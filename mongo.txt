@@ -1,0 +1,66 @@
+## create database
+use db-name
+##read database
+show database
+## create collection
+db.createCollection(collection-name)
+#create document 
+insertOne //to insert a simgle document
+insertMultiple//
+cls-to clear
+##reading database
+findOne(condition)
+find(condition)
+##update documents(s)
+updateOne(cond,update)
+updateMany(cond,update)
+$set
+##create document
+##query operators
+{fields:{operator:value}}
+comparison query operator
+$eq
+$neq
+$gt
+$gte
+$in
+$nin
+show database(if u forget name)
+use create for one more database
+retriving 
+findOne(if u do not supply the cond)
+find
+$all(ex:skills)
+$in (for not only for array ,for all)
+##update
+updateOne
+updateMany
+if we want remove one array we use update not delete
+##operations
+insertion(updtae)
+$push(insert ele end of the array)
+$addToSet(add ele to any array if they do not already exist)
+$push&$each-add multiple elements
+$pop-removes the first/last element
+$pull-remove one ele matcheed with condition
+$pullAll-remove all ele
+
+
+
+
+
+
+
+
+### create databse
+use db-name
+
+###read databases
+show database
+
+###create collection
+db.createCollection(collection-name)
+
+###create document
+insertOne(document)
+insertMany([doc1,doc2])

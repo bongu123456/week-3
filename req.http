@@ -1,0 +1,79 @@
+GET http://127.0.0.1:3000/user-api/users
+
+###
+POST http://127.0.0.1:3000/user-api/users
+Content-Type: application/json
+
+{
+    "id":101,
+    "name":"sudh",
+    "age":21
+}
+
+###
+PUT http://127.0.0.1:3000/user-api/users/101
+Content-Type: application/json
+
+{
+    "id":101,
+    "namme":"ssss",
+    "age":21
+}
+
+### read a user by its id
+GET http://127.0.0.1:3000/user-api/users/101
+
+
+
+
+###
+DELETE http://127.0.0.1:3000/user-api/users/101
+
+
+
+
+
+
+
+
+
+###
+GET http://127.0.0.1:3000/product-api/products
+
+
+###
+POST http://127.0.0.1:3000/product-api/products
+Content-Type: application/json
+
+{
+  "id": 1000,
+  "name": "iPhone",
+  "price": 1200,
+  "brand": "Apple"
+}
+
+
+
+
+###
+PUT http://127.0.0.1:3000/product-api/products/1000
+Content-Type: application/json
+
+{
+    "id":1000,
+    "name":"iphone14",
+    "price":1300,
+    "brand":"sams"
+}
+
+
+
+
+###
+GET http://127.0.0.1:3000/product-api/products/1000
+
+###
+GET http://127.0.0.1:3000/product-api/products/brand/sams
+
+###
+DELETE http://127.0.0.1:3000/product-api/products/1000
